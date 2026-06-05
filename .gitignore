@@ -1,0 +1,12 @@
+.DS_Store
+
+# Go local caches used by sandboxed verification
+backend/.gocache/
+backend/.gomodcache/
+
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+
